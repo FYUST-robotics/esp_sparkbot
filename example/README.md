@@ -5,6 +5,7 @@
 # 示例列表
 
 - [factory_demo_v1](./factory_demo_v1): **出厂固件**，包含：桌面钟、大模型语音对话、敲木鱼、摇色子、2048、摄像头
+- [volc_rtc_sparkbot](./volc_rtc_sparkbot): 连接豆包 volcano rtc 云端并进行语音交互
 - [human_face_recognition_no_wakenet](./human_face_recognition_no_wakenet)：离线人脸识别和移动检测
 - [usb_extend_screen_s3](./usb_extend_screen_s3)：将 ESP-SparkBot 变成 Windows 副屏
 - [bilibili_fans](./bilibili_fans): 实时显示当前的 B 站粉丝数
