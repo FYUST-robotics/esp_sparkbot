@@ -358,18 +358,19 @@ static void fish_lottie_timer_player_cb(lv_timer_t *tmr)
 {
     static int position_x = FISH_X_START;
 
-    if ((int)lv_lottie_get_start_f(ui_fish_canvas) > 35 &&  position_x <= FISH_X_START) {
+    uint32_t begin, end;
+    lv_lottie_get_segment(ui_fish_canvas, &begin, &end);
+
+    if (begin > 35 &&  position_x <= FISH_X_START) {
         lv_lottie_set_segment(ui_fish_canvas, 1, 36 - 1, true);
         ESP_LOGI(TAG, "reset fish");
     }
 
-    if ((int)lv_lottie_get_start_f(ui_fish_canvas) > 35) {
+    if (begin > 35) {
         position_x = (position_x < FISH_X_END) ? position_x + 5 : FISH_X_START;
-        // ESP_LOGI(TAG, "position_x: %d", position_x);
         lv_obj_set_x(ui_fish_canvas, position_x);
     } else {
         position_x = (position_x < FISH_X_END) ? position_x + 2 : FISH_X_START;
-        // ESP_LOGI(TAG, "position_x: %d", position_x);
         lv_obj_set_x(ui_fish_canvas, position_x);
     }
 }

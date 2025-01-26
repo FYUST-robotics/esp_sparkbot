@@ -4,13 +4,11 @@ idf_component_register(
                         "./ui"
                         "./ui/screens"
                         "app"
-                        "./lottie_player"
                         "./server"
                     INCLUDE_DIRS 
                         "."
                         "./ui"
                         "app"
-                        "./lottie_player"
                         "./server"
                     )
 

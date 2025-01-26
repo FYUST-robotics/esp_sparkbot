@@ -1,6 +1,7 @@
 # Example project files
 build_esp*_*/
 sdkconfig.old
+sdkconfig
 .DS_Store
 
 # ESP-IDF default build directory name

@@ -389,18 +389,18 @@ static esp_err_t ws_handler(httpd_req_t *req) {
 }
 
 /* WebSocket Sender */
-static esp_err_t ws_send_frame_wrapper(void * arg) {
+static void ws_send_frame_wrapper(void * arg) {
     if (g_resp_handle == NULL) {
         ESP_LOGE(TAG, "g_resp_handle is NULL");
         stop_ws_stream();
         free(((httpd_ws_frame_t *)arg)->payload);
         free(arg);
-        return ESP_ERR_HTTPD_BASE;
+        return;
     }
     httpd_ws_send_frame_async(g_resp_handle->hd, g_resp_handle->fd, (httpd_ws_frame_t *)arg);
     free(((httpd_ws_frame_t *)arg)->payload);
     free(arg);
-    return ESP_OK;
+    return;
 }
 
 static esp_err_t ws_async_send(httpd_ws_frame_t* ws_pkt) {

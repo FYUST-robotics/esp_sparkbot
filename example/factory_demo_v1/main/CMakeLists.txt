@@ -8,14 +8,12 @@ idf_component_register(
         "./ui/images"
         "./app"
         "./tinyGL_cube"
-        "./lottie_player"
         "./game_2048"
     INCLUDE_DIRS 
         "." 
         "./ui" 
         "./app"
         "./tinyGL_cube"
-        "./lottie_player"
         "./game_2048"
     )
 target_compile_options(${COMPONENT_LIB} PRIVATE "-Wno-format" "-Wno-unused-variable")
