@@ -12,4 +12,4 @@
 - [tank](./tank)：无线遥控侦查小车
   - [c2_tracked_chassis](./tank/c2_tracked_chassis)：ESP32-C2 控制履带小车底盘
   - [sparkbot_motion_control](./tank/sparkbot_motion_control)：ESP-SparkBot 作为小车主控
-
+- [yolo_demo](./yolo_demo)：通过本地 YOLO 模型实现视觉识别。轻触头部开始识别，获得识别结果后再次触摸头部可返回准备界面
